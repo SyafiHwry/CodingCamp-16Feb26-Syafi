@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>To Do List - RevoU</title>
+</head>
+<body>
+    <header>
+    <h1>Just Do It</h1>
+    </header>
+    
+    <main>
+        <section class="container">
+            <section class="input-area">
+                <input type="text" id="taskInput" placeholder="Masukkan task...">
+                <input type="date" id="dateInput">
+                <button onclick="addTask()">+</button>
+            </section>
+
+            <section class="filter-area">
+                <label for="filterSelect">Filter:</label>
+                <select id="filterSelect" onchange="filterTasks()">
+                    <option value="all">Semua</option>
+                    <option value="active">Belum Selesai</option>
+                    <option value="completed">Selesai</option>
+                </select>
+            </section>
+
+            <section class="task-area">
+                <ul id="taskList"></ul>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 To Do List App - RevoU</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
